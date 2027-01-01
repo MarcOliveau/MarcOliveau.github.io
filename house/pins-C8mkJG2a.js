@@ -1,0 +1,1 @@
+var e=`/house/pins-LLo_lVcw.m4a`;export{e as default};

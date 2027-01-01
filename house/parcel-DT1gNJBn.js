@@ -1,0 +1,1 @@
+var e=`/house/parcel-CDqycixZ.m4a`;export{e as default};

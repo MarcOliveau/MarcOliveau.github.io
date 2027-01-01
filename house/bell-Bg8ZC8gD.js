@@ -1,0 +1,1 @@
+var e=`/house/bell-DMsvgOSB.m4a`;export{e as default};

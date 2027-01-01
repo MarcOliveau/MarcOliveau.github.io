@@ -1,0 +1,1 @@
+var e=`/house/flap-DNCgBHEj.m4a`;export{e as default};

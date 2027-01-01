@@ -1,0 +1,1 @@
+var e=`/house/lid-up-D8xPWsaT.m4a`;export{e as default};

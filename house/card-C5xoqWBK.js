@@ -1,0 +1,1 @@
+var e=`/house/card-CvtMzpvC.m4a`;export{e as default};

@@ -1,0 +1,1 @@
+var e={fps:60,frames:54,size:[928,1336],matte:!1,track:[]};export{e as default};

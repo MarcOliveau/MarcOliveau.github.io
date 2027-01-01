@@ -1,0 +1,1 @@
+var e=`/house/table-BbT9ne4l.m4a`;export{e as default};

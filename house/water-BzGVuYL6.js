@@ -1,0 +1,1 @@
+var e=`/house/water-C6RpYpk5.m4a`;export{e as default};

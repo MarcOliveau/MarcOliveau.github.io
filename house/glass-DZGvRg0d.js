@@ -1,0 +1,1 @@
+var e=`/house/glass-Ce6R-MWi.m4a`;export{e as default};

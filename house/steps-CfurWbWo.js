@@ -1,0 +1,1 @@
+var e=`/house/steps-BYdkMKMX.m4a`;export{e as default};

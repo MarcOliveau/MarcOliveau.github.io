@@ -1,0 +1,1 @@
+var e=`/house/telephone-B-F7shX_.m4a`;export{e as default};

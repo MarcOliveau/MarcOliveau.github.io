@@ -1,0 +1,1 @@
+var e=`/house/loom-CS7UT-oB.m4a`;export{e as default};

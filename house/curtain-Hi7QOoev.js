@@ -1,0 +1,1 @@
+var e=`/house/curtain-B4HLzH7U.m4a`;export{e as default};

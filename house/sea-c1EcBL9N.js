@@ -1,0 +1,1 @@
+var e=`/house/sea-Qvj5ywZc.m4a`;export{e as default};

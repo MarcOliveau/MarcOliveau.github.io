@@ -1,0 +1,1 @@
+var e=`/house/drawer-C2mJkurW.m4a`;export{e as default};

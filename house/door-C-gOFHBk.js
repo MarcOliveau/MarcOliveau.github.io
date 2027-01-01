@@ -1,0 +1,1 @@
+var e=`/house/door-C8vxp_dA.m4a`;export{e as default};

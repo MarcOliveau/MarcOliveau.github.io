@@ -1,0 +1,1 @@
+var e=`/house/garden-CX57Uk1u.m4a`;export{e as default};

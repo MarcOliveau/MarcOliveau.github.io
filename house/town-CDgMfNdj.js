@@ -1,0 +1,1 @@
+var e=`/house/town-DE_fDTva.m4a`;export{e as default};
